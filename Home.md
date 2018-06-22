@@ -6,5 +6,4 @@ This wiki contains information about the on-going development of Wolf.
 - [Roadmap]() - schedule and upcoming releases
 - Developer documentation - for those looking to build and make contributions to Wolf
   - [How to contribute]()
-  - [Building from source]()
   - [Engineering guidelines]()
