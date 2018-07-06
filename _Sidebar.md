@@ -1,5 +1,4 @@
 * [Home](https://github.com/great-lakes/botbuilder-wolf/wiki/Home)
-* [Project Readme](great-lakes/botbuilder-wolf/blob/master/README)
 * [Roadmap](https://github.com/great-lakes/botbuilder-wolf/wiki/Roadmap)
 * [Changelog](https://github.com/great-lakes/botbuilder-wolf/wiki/Changelog)
 * Contributing
