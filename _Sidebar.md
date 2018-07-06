@@ -3,4 +3,4 @@
 * [Changelog](https://github.com/great-lakes/botbuilder-wolf/wiki/Changelog)
 * Contributing
   * How to contribute
-  * Engineering guidelines
+  * [Code of Conduct](https://github.com/great-lakes/botbuilder-wolf/wiki/Code-of-Conduct)
