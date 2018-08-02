@@ -2,12 +2,12 @@
 Below is the schedule and roadmap for Wolf. Please note that these dates and feature plans are all subject to change.
 
 ## Schedule
-| Release	| Time frame*   |
-| :-----------: |:-------------:|
+| Release	| Time frame*        |
+| :-----------: |:------------------:|
+| 2.0.0         | Q1 2019            |
+| 1.2.x         | Q4 2018            |
+| 1.1.x         | Q4 2018            |
 | 1.0.0         | Q3 2018 - Complete |
-| 1.1.x         | Q4 2018       |
-| 1.2.x         | Q4 2018       |
-| 2.0.0         | Q1 2019       |
 
 _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 
