@@ -19,7 +19,7 @@ _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 - Slot level validation
 - Slot level required confirmation (slot dependencies)
 - Types fully defined for TypeScript use
-- Redux DevTools support
+- Redux Remote DevTools support
 
 ## 1.1.0 Roadmap
 - Cancellation (conversation and ability level) [Issue #46](https://github.com/great-lakes/botbuilder-wolf/issues/46)
