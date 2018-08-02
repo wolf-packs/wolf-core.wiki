@@ -11,7 +11,7 @@ Below is the schedule and roadmap for Wolf. Please note that these dates and fea
 _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 
 ## 1.0.0 Roadmap
-- Defined `Ability.ts` interface
+- Defined `ability.ts` interface
 - Basic `nextAbility` support (ability branching)
 - Automatic slot detection/filling
 - Automatic detection of completed abilities
@@ -22,6 +22,7 @@ _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 - Redux Remote DevTools support
 
 ## 1.1.0 Roadmap
+- Integration patterns defined (`ability.ts` hot swap/loading)
 - Cancellation (conversation and ability level) [Issue #46](https://github.com/great-lakes/botbuilder-wolf/issues/46)
 - More Robust `nextAbility` support [Issue #60](https://github.com/great-lakes/botbuilder-wolf/issues/60)
 
