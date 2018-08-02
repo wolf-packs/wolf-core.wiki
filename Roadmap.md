@@ -5,8 +5,24 @@ Below is the schedule and roadmap for Wolf. Please note that these dates and fea
 | Release	| Time frame*   |
 | :-----------: |:-------------:|
 | 1.0.0         | Q3 2018       |
+| 1.1.x         | Q4 2018       |
+| 1.2.x         | Q4 2018       |
 
 _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 
 ## 1.0.0 Roadmap
-Features:
+- Defined `Ability.ts` interface
+- Basic `nextAbility` support (ability branching)
+- Automatic slot detection/filling
+- Automatic detection of completed abilities
+- Asynchronous support for ability `onComplete`
+- Slot level validation
+- Slot level required confirmation (slot dependencies)
+- Types fully defined for TypeScript use
+
+## 1.1.0 Roadmap
+- Cancellation (conversation and ability level) [Issue #46](https://github.com/great-lakes/botbuilder-wolf/issues/46)
+- More Robust `nextAbility` support [Issue #60](https://github.com/great-lakes/botbuilder-wolf/issues/60)
+
+## 1.2.0 Roadmap
+- Ability dependencies
