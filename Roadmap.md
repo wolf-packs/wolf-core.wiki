@@ -31,4 +31,4 @@ _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 - Ability dependencies
 
 ## 2.0.0 Features
-- slot tags (to facilitate NLP entity.name matching).. decouples `slotName` and `entity.name`
+- Slot tags (to facilitate NLP entity.name matching).. decouples `slotName` and `entity.name`
