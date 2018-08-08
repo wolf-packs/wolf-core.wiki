@@ -4,7 +4,7 @@ Below is the schedule and roadmap for Wolf. Please note that these dates and fea
 ## Schedule
 | Release	| Time frame*        |
 | :-----------: |:------------------:|
-| 2.0.0         | Q1 2019            |
+| 2.0.0         | Q4 2018            |
 | 1.2.x         | Q4 2018            |
 | 1.1.x         | Q4 2018            |
 | 1.0.0         | Q3 2018 - Complete |
@@ -13,6 +13,9 @@ _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 
 ## 2.0.0 Features
 - Slot tags (to facilitate NLP entity.name matching).. decouples `slotName` and `entity.name`
+- slotData API endpoint
+- Flexible ability get function. (supports asynchronous operations)
+- No Redux Dev Tool dependency
 
 ## 1.2.0 Features
 - Ability dependencies
