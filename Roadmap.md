@@ -17,7 +17,6 @@ _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 - Ability dependencies
 
 ## 2.0.0 Features
-- slotData API endpoint
 - Multi-ability onCompletes per turn
 - Flexible ability get function (supports asynchronous operations)
 - Flexbile slot data get function (supports asynchronous operations)
