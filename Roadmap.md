@@ -13,7 +13,7 @@ Below is the schedule and roadmap for Wolf. Please note that these dates and fea
 
 _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 
-## 3.0-alpha Features
+## 3.0.0-alpha Features
 - Framework agnostic
 - Modular approach invoking Wolf using middleware and adapters
 - Separation of slots and abilities (allow many-to-many relationships)
