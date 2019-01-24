@@ -4,7 +4,8 @@ Below is the schedule and roadmap for Wolf. Please note that these dates and fea
 ## Schedule
 | Release	| Time frame*        |
 | :-----------: |:------------------:|
-| 2.4.0         | Q1 2019            |
+| 3.0.0-alpha   | Q1 2019            |
+| 2.4.0         | Q1 2019 - Shifted  |
 | 2.3.0         | Q4 2018 - Complete |
 | 2.2.0         | Q4 2018 - Complete |
 | 2.0.0         | Q4 2018 - Complete |
@@ -12,7 +13,14 @@ Below is the schedule and roadmap for Wolf. Please note that these dates and fea
 
 _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 
-## 2.4.0 Features
+## 3.0-alpha
+- Framework agnostic
+- Modular approach invoking Wolf using middleware and adapters
+- Separation of slots and abilities (allow many-to-many relationships)
+- Support for asynchronous  in all user defined functions
+- Better interface for slot and abilities
+
+## 2.4.0 Features | shifted - plan to be released as part of 3.0-alpha
 - Cancellation (conversation and ability level) [Issue #46](https://github.com/great-lakes/botbuilder-wolf/issues/46)
 - Slot tags (to facilitate NLP entity.name matching).. decouples `slotName` and `entity.name`
 - More Robust `nextAbility` support [Issue #60](https://github.com/great-lakes/botbuilder-wolf/issues/60)
