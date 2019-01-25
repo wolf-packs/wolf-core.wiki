@@ -19,7 +19,8 @@ _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 - Separation of slots and abilities (allow many-to-many relationships)
 - Support for asynchronous  in all user defined functions
 - Better interface for slot and abilities
-- Support multiple instances of the same incomplete abilities
+- Support multiple instances of the same incomplete
+- Allow multiple abilities to run in a single turn
 
 ## 2.4.0 Features | shifted - plan to be released as part of 3.0-alpha
 - Cancellation (conversation and ability level) [Issue #46](https://github.com/great-lakes/botbuilder-wolf/issues/46)
