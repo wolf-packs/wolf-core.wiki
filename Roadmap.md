@@ -23,7 +23,8 @@ _* References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based_
 
 ## 2.4.0 Features | shifted - plan to be released as part of 3.0-alpha
 - Cancellation (conversation and ability level) [Issue #46](https://github.com/great-lakes/botbuilder-wolf/issues/46)
-- Slot tags (to facilitate NLP entity.name matching).. decouples `slotName` and `entity.name`
+- ~~Slot tags (to facilitate NLP entity.name matching).. decouples `slotName` and `entity.name`~~
+  - addressed by 'Seperation of slots and abilities` in 3.0.0-alpha
 - More Robust `nextAbility` support [Issue #60](https://github.com/great-lakes/botbuilder-wolf/issues/60)
 - Ability dependencies
 
